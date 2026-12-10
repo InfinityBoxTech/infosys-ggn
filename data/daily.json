@@ -1,0 +1,1265 @@
+[
+ {
+  "date": "2026-11-01",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": false
+ },
+ {
+  "date": "2026-11-02",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": false
+ },
+ {
+  "date": "2026-11-03",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 374,
+   "p3": 313,
+   "wg": 628,
+   "tb": 300,
+   "ts": 0,
+   "spoon": 638,
+   "fork": 38,
+   "crate": 11
+  },
+  "collected": {
+   "p5": 436,
+   "p3": 281,
+   "wg": 621,
+   "tb": 230,
+   "ts": 0,
+   "spoon": 635,
+   "fork": 59,
+   "crate": 11
+  },
+  "stock": {
+   "p5": 92,
+   "p3": 79,
+   "wg": 482,
+   "tb": 109,
+   "ts": 300,
+   "spoon": 681,
+   "fork": 1453,
+   "crate": 4
+  }
+ },
+ {
+  "date": "2026-11-04",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 1,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 436,
+   "p3": 281,
+   "wg": 553,
+   "tb": 230,
+   "ts": 0,
+   "spoon": 635,
+   "fork": 59,
+   "crate": 11
+  },
+  "collected": {
+   "p5": 331,
+   "p3": 322,
+   "wg": 657,
+   "tb": 192,
+   "ts": 0,
+   "spoon": 582,
+   "fork": 26,
+   "crate": 10
+  },
+  "stock": {
+   "p5": 197,
+   "p3": 38,
+   "wg": 378,
+   "tb": 147,
+   "ts": 300,
+   "spoon": 734,
+   "fork": 1486,
+   "crate": 5
+  }
+ },
+ {
+  "date": "2026-11-05",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": false
+ },
+ {
+  "date": "2026-11-06",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 343,
+   "p3": 322,
+   "wg": 560,
+   "tb": 109,
+   "ts": 0,
+   "spoon": 467,
+   "fork": 32,
+   "crate": 10
+  },
+  "collected": {
+   "p5": 129,
+   "p3": 291,
+   "wg": 506,
+   "tb": 183,
+   "ts": 0,
+   "spoon": 309,
+   "fork": 23,
+   "crate": 7
+  },
+  "stock": {
+   "p5": 399,
+   "p3": 69,
+   "wg": 499,
+   "tb": 156,
+   "ts": 300,
+   "spoon": 1007,
+   "fork": 1489,
+   "crate": 8
+  }
+ },
+ {
+  "date": "2026-11-07",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 399,
+   "p3": 69,
+   "wg": 499,
+   "tb": 156,
+   "ts": 300,
+   "spoon": 1007,
+   "fork": 1489,
+   "crate": 8
+  },
+  "idle": true
+ },
+ {
+  "date": "2026-11-08",
+  "dc_photos": 0,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 399,
+   "p3": 69,
+   "wg": 499,
+   "tb": 156,
+   "ts": 300,
+   "spoon": 1007,
+   "fork": 1489,
+   "crate": 8
+  },
+  "idle": true
+ },
+ {
+  "date": "2026-11-09",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 291,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 67,
+   "p3": 225,
+   "wg": 101,
+   "tb": 146,
+   "ts": 0,
+   "spoon": 268,
+   "fork": 13,
+   "crate": 4
+  },
+  "stock": {
+   "p5": 332,
+   "p3": 135,
+   "wg": 398,
+   "tb": 10,
+   "ts": 300,
+   "spoon": 739,
+   "fork": 1476,
+   "crate": 4
+  }
+ },
+ {
+  "date": "2026-11-10",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 281,
+   "p3": 225,
+   "wg": 280,
+   "tb": 150,
+   "ts": 0,
+   "spoon": 268,
+   "fork": 0,
+   "crate": 7
+  },
+  "collected": {
+   "p5": 96,
+   "p3": 317,
+   "wg": 300,
+   "tb": 160,
+   "ts": 47,
+   "spoon": 331,
+   "fork": 20,
+   "crate": 6
+  },
+  "stock": {
+   "p5": 517,
+   "p3": 43,
+   "wg": 378,
+   "tb": 0,
+   "ts": 253,
+   "spoon": 676,
+   "fork": 1456,
+   "crate": 7
+  }
+ },
+ {
+  "date": "2026-11-11",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 100,
+   "p3": 200,
+   "wg": 168,
+   "tb": 175,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 4
+  },
+  "collected": {
+   "p5": 207,
+   "p3": 182,
+   "wg": 200,
+   "tb": 155,
+   "ts": 0,
+   "spoon": 114,
+   "fork": 0,
+   "crate": 5
+  },
+  "stock": {
+   "p5": 410,
+   "p3": 61,
+   "wg": 346,
+   "tb": 20,
+   "ts": 253,
+   "spoon": 562,
+   "fork": 1456,
+   "crate": 6
+  }
+ },
+ {
+  "date": "2026-11-12",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 207,
+   "p3": 182,
+   "wg": 100,
+   "tb": 100,
+   "ts": 0,
+   "spoon": 114,
+   "fork": 0,
+   "crate": 5
+  },
+  "collected": {
+   "p5": 402,
+   "p3": 186,
+   "wg": 100,
+   "tb": 142,
+   "ts": 0,
+   "spoon": 304,
+   "fork": 22,
+   "crate": 7
+  },
+  "stock": {
+   "p5": 215,
+   "p3": 57,
+   "wg": 346,
+   "tb": null,
+   "ts": 253,
+   "spoon": 372,
+   "fork": 1434,
+   "crate": 4
+  }
+ },
+ {
+  "date": "2026-11-13",
+  "dc_photos": 1,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 347,
+   "wg": 280,
+   "tb": 224,
+   "ts": 0,
+   "spoon": 304,
+   "fork": 22,
+   "crate": 6
+  },
+  "collected": null,
+  "stock": null,
+  "note": "No return challan was recorded for this day, so collections and end-of-day stock are not shown; they are carried into the next day's report."
+ },
+ {
+  "date": "2026-11-14",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 215,
+   "p3": 404,
+   "wg": 626,
+   "tb": 202,
+   "ts": 253,
+   "spoon": 676,
+   "fork": 1456,
+   "crate": 10
+  },
+  "idle": true
+ },
+ {
+  "date": "2026-11-15",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 215,
+   "p3": 404,
+   "wg": 626,
+   "tb": 202,
+   "ts": 253,
+   "spoon": 676,
+   "fork": 1456,
+   "crate": 10
+  },
+  "idle": true
+ },
+ {
+  "date": "2026-11-16",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 650,
+   "p3": 250,
+   "wg": 280,
+   "tb": 313,
+   "ts": 0,
+   "spoon": 720,
+   "fork": 56,
+   "crate": 13
+  },
+  "collected": {
+   "p5": 417,
+   "p3": 350,
+   "wg": 320,
+   "tb": 309,
+   "ts": 0,
+   "spoon": 719,
+   "fork": 55,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 233,
+   "p3": 54,
+   "wg": 306,
+   "tb": 6,
+   "ts": 253,
+   "spoon": 27,
+   "fork": 1401,
+   "crate": 14
+  }
+ },
+ {
+  "date": "2026-11-17",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 417,
+   "p3": 350,
+   "wg": 320,
+   "tb": 309,
+   "ts": 0,
+   "spoon": 719,
+   "fork": 55,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 475,
+   "p3": 334,
+   "wg": 305,
+   "tb": 172,
+   "ts": 0,
+   "spoon": 753,
+   "fork": 42,
+   "crate": 14
+  },
+  "stock": {
+   "p5": 175,
+   "p3": 70,
+   "wg": 321,
+   "tb": 143,
+   "ts": 253,
+   "spoon": 0,
+   "fork": 1414,
+   "crate": 9
+  }
+ },
+ {
+  "date": "2026-11-18",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 1,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 475,
+   "p3": 334,
+   "wg": 305,
+   "tb": 172,
+   "ts": 0,
+   "spoon": 753,
+   "fork": 42,
+   "crate": 11
+  },
+  "collected": null,
+  "stock": null,
+  "note": "No return challan was recorded for this day, so collections and end-of-day stock are not shown; they are carried into the next day's report."
+ },
+ {
+  "date": "2026-11-19",
+  "dc_photos": 1,
+  "rc_photos": 2,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 400,
+   "p3": 340,
+   "wg": 305,
+   "tb": 300,
+   "ts": 0,
+   "spoon": 753,
+   "fork": 50,
+   "crate": 10
+  },
+  "collected": {
+   "p5": 486,
+   "p3": 277,
+   "wg": 336,
+   "tb": 262,
+   "ts": 0,
+   "spoon": 741,
+   "fork": 49,
+   "crate": 10
+  },
+  "stock": {
+   "p5": 52,
+   "p3": 128,
+   "wg": 280,
+   "tb": 40,
+   "ts": 253,
+   "spoon": 45,
+   "fork": 1402,
+   "crate": 7
+  }
+ },
+ {
+  "date": "2026-11-20",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 486,
+   "p3": 277,
+   "wg": 336,
+   "tb": 262,
+   "ts": 0,
+   "spoon": 741,
+   "fork": 49,
+   "crate": 11
+  },
+  "collected": {
+   "p5": 358,
+   "p3": 268,
+   "wg": 300,
+   "tb": 337,
+   "ts": 0,
+   "spoon": 668,
+   "fork": 40,
+   "crate": 11
+  },
+  "stock": {
+   "p5": 180,
+   "p3": 137,
+   "wg": 316,
+   "tb": null,
+   "ts": 253,
+   "spoon": 118,
+   "fork": 1411,
+   "crate": 7
+  }
+ },
+ {
+  "date": "2026-11-21",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 183,
+   "p3": 70,
+   "wg": 224,
+   "tb": 56,
+   "ts": 0,
+   "spoon": 246,
+   "fork": 993,
+   "crate": 4
+  },
+  "note": "Physical stock count at site by the InfinityBox account manager; stock figures reset to the counted quantities.",
+  "idle": true
+ },
+ {
+  "date": "2026-11-22",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 183,
+   "p3": 70,
+   "wg": 224,
+   "tb": 56,
+   "ts": 0,
+   "spoon": 246,
+   "fork": 993,
+   "crate": 4
+  },
+  "idle": true
+ },
+ {
+  "date": "2026-11-23",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 358,
+   "p3": 269,
+   "wg": 288,
+   "tb": 324,
+   "ts": 0,
+   "spoon": 670,
+   "fork": 40,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 440,
+   "p3": 260,
+   "wg": 332,
+   "tb": 320,
+   "ts": 0,
+   "spoon": 720,
+   "fork": 47,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 101,
+   "p3": 79,
+   "wg": 180,
+   "tb": 60,
+   "ts": 0,
+   "spoon": 196,
+   "fork": 986,
+   "crate": 4
+  }
+ },
+ {
+  "date": "2026-11-24",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 440,
+   "p3": 260,
+   "wg": 332,
+   "tb": 320,
+   "ts": 0,
+   "spoon": 720,
+   "fork": 47,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 215,
+   "p3": 328,
+   "wg": 311,
+   "tb": 263,
+   "ts": 0,
+   "spoon": 425,
+   "fork": 24,
+   "crate": 7
+  },
+  "stock": {
+   "p5": 326,
+   "p3": 11,
+   "wg": 201,
+   "tb": 117,
+   "ts": 0,
+   "spoon": 491,
+   "fork": 1009,
+   "crate": 6
+  }
+ },
+ {
+  "date": "2026-11-25",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 215,
+   "p3": 328,
+   "wg": 311,
+   "tb": 263,
+   "ts": 0,
+   "spoon": 425,
+   "fork": 24,
+   "crate": 8
+  },
+  "collected": {
+   "p5": 430,
+   "p3": 277,
+   "wg": 360,
+   "tb": 328,
+   "ts": 0,
+   "spoon": 661,
+   "fork": 35,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 111,
+   "p3": 62,
+   "wg": 152,
+   "tb": 52,
+   "ts": 0,
+   "spoon": 255,
+   "fork": 998,
+   "crate": 5
+  }
+ },
+ {
+  "date": "2026-11-26",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 430,
+   "p3": 277,
+   "wg": 360,
+   "tb": 328,
+   "ts": 0,
+   "spoon": 661,
+   "fork": 35,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 432,
+   "p3": 272,
+   "wg": 300,
+   "tb": 302,
+   "ts": 0,
+   "spoon": 660,
+   "fork": 50,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 109,
+   "p3": 67,
+   "wg": 212,
+   "tb": 78,
+   "ts": 0,
+   "spoon": 256,
+   "fork": 983,
+   "crate": 5
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 432,
+   "p3": 272,
+   "wg": 300,
+   "tb": 302,
+   "ts": 0,
+   "spoon": 600,
+   "fork": 50,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 412,
+   "p3": 311,
+   "wg": 340,
+   "tb": 316,
+   "ts": 0,
+   "spoon": 608,
+   "fork": 48,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 129,
+   "p3": 28,
+   "wg": 172,
+   "tb": 64,
+   "ts": 0,
+   "spoon": 248,
+   "fork": 985,
+   "crate": 5
+  }
+ },
+ {
+  "date": "2026-11-28",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 129,
+   "p3": 28,
+   "wg": 172,
+   "tb": 64,
+   "ts": 0,
+   "spoon": 248,
+   "fork": 985,
+   "crate": 5
+  },
+  "idle": true
+ },
+ {
+  "date": "2026-11-29",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "collected": {
+   "p5": 0,
+   "p3": 0,
+   "wg": 0,
+   "tb": 0,
+   "ts": 0,
+   "spoon": 0,
+   "fork": 0,
+   "crate": 0
+  },
+  "stock": {
+   "p5": 129,
+   "p3": 28,
+   "wg": 172,
+   "tb": 64,
+   "ts": 0,
+   "spoon": 248,
+   "fork": 985,
+   "crate": 5
+  },
+  "idle": true
+ },
+ {
+  "date": "2026-11-30",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 412,
+   "p3": 311,
+   "wg": 340,
+   "tb": 313,
+   "ts": 0,
+   "spoon": 608,
+   "fork": 48,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 336,
+   "p3": 335,
+   "wg": 320,
+   "tb": 299,
+   "ts": 0,
+   "spoon": 644,
+   "fork": 47,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 205,
+   "p3": 4,
+   "wg": 192,
+   "tb": 78,
+   "ts": 0,
+   "spoon": 212,
+   "fork": 986,
+   "crate": 5
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "dc_photos": 1,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 336,
+   "p3": 335,
+   "wg": 320,
+   "tb": 299,
+   "ts": 0,
+   "spoon": 644,
+   "fork": 47,
+   "crate": 9
+  },
+  "collected": null,
+  "stock": null,
+  "note": "No return challan was recorded for this day, so collections and end-of-day stock are not shown; they are carried into the next day's report."
+ },
+ {
+  "date": "2026-12-02",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 379,
+   "p3": 319,
+   "wg": 265,
+   "tb": 305,
+   "ts": 0,
+   "spoon": 600,
+   "fork": 31,
+   "crate": 10
+  },
+  "collected": {
+   "p5": 375,
+   "p3": 300,
+   "wg": 306,
+   "tb": 319,
+   "ts": 0,
+   "spoon": 650,
+   "fork": 61,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 166,
+   "p3": 39,
+   "wg": 206,
+   "tb": 58,
+   "ts": 0,
+   "spoon": 206,
+   "fork": 972,
+   "crate": 5
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "dc_photos": 1,
+  "rc_photos": 2,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 375,
+   "p3": 300,
+   "wg": 306,
+   "tb": 319,
+   "ts": 0,
+   "spoon": 650,
+   "fork": 61,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 362,
+   "p3": 318,
+   "wg": 300,
+   "tb": 339,
+   "ts": 0,
+   "spoon": 627,
+   "fork": 47,
+   "crate": 9
+  },
+  "stock": {
+   "p5": 179,
+   "p3": 21,
+   "wg": 212,
+   "tb": 38,
+   "ts": 0,
+   "spoon": 229,
+   "fork": 986,
+   "crate": 5
+  }
+ },
+ {
+  "date": "2026-12-04",
+  "dc_photos": 1,
+  "rc_photos": 2,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 362,
+   "p3": 318,
+   "wg": 300,
+   "tb": 339,
+   "ts": 0,
+   "spoon": 627,
+   "fork": 47,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 400,
+   "p3": 336,
+   "wg": 328,
+   "tb": 292,
+   "ts": 0,
+   "spoon": 660,
+   "fork": 27,
+   "crate": 12
+  },
+  "stock": {
+   "p5": 141,
+   "p3": 3,
+   "wg": 184,
+   "tb": 85,
+   "ts": 0,
+   "spoon": 196,
+   "fork": 1006,
+   "crate": 2
+  }
+ },
+ {
+  "date": "2026-12-05",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": false
+ },
+ {
+  "date": "2026-12-06",
+  "dc_photos": 0,
+  "rc_photos": 0,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": false
+ },
+ {
+  "date": "2026-12-07",
+  "dc_photos": 1,
+  "rc_photos": 2,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": true,
+  "provisional": true,
+  "delivered": {
+   "p5": 400,
+   "p3": 336,
+   "wg": 328,
+   "tb": 292,
+   "spoon": 660,
+   "fork": 27,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 430,
+   "p3": 319,
+   "wg": 350,
+   "tb": 266,
+   "spoon": 656,
+   "fork": 50,
+   "crate": 9
+  },
+  "stock": null,
+  "note": "From the delivery and return challans; the daily stock report for this day is pending."
+ },
+ {
+  "date": "2026-12-08",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": true,
+  "provisional": true,
+  "delivered": {
+   "p5": 430,
+   "p3": 319,
+   "wg": 350,
+   "tb": 266,
+   "spoon": 656,
+   "fork": 50,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 448,
+   "p3": 340,
+   "wg": 300,
+   "tb": 294,
+   "spoon": 706,
+   "fork": 44,
+   "crate": 9
+  },
+  "stock": null,
+  "note": "From the delivery and return challans; the daily stock report for this day is pending."
+ },
+ {
+  "date": "2026-12-09",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": false,
+  "reported": true,
+  "provisional": true,
+  "delivered": {
+   "p5": 448,
+   "p3": 340,
+   "wg": 300,
+   "tb": 294,
+   "spoon": 706,
+   "fork": 44,
+   "crate": 9
+  },
+  "collected": {
+   "p5": 423,
+   "p3": 322,
+   "wg": 320,
+   "tb": 346,
+   "spoon": 700,
+   "fork": 47,
+   "crate": 9
+  },
+  "stock": null,
+  "note": "From the delivery and return challans; the daily stock report for this day is pending."
+ }
+]
