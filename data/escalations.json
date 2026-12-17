@@ -1,9 +1,58 @@
 [
- {"raised":"2026-11-03","issue":"Evening pickup team not yet at site for the used-plate collection","response":"Vehicle was already on the way; collection completed the same night.","status":"closed","closed":"2026-11-03"},
- {"raised":"2026-11-13","issue":"5CP plates not delivered on 13 Nov; water glasses short the day before","response":"280 water glasses delivered on 13 Nov. Dispatch plan corrected: 650 5CP plates delivered on 16 Nov.","status":"closed","closed":"2026-11-16"},
- {"raised":"2026-11-16","issue":"No plates or glasses in the food court for breakfast, and none over the weekend","response":"Delivery reached site at 08:35 with 650 5CP plates, 250 3CP plates, 280 water glasses and 313 tea glasses. Weekend stock planning reviewed the same day.","status":"closed","closed":"2026-11-16"},
- {"raised":"2026-11-17","issue":"Tea glasses not dispatched in the morning delivery","response":"Second vehicle sent; fresh tea glasses reached site at 13:23 the same day.","status":"closed","closed":"2026-11-17"},
- {"raised":"2026-11-18","issue":"Some plates from the previous day's batch not cleaned or buffed properly","response":"QC supervisor re-briefed the same morning; every batch is now double-checked before dispatch.","status":"closed","closed":"2026-11-18"},
- {"raised":"2026-11-20","issue":"Plates not available for breakfast","response":"Fixed the same morning. The InfinityBox account manager visited on 21 Nov and reconciled stock at site with a physical count.","status":"closed","closed":"2026-11-21"},
- {"raised":"2026-12-02","issue":"Morning delivery not yet received at 09:34","response":"Vehicle reached site the same minute and stock was handed over.","status":"closed","closed":"2026-12-02"}
+ {
+  "raised": "2026-11-03",
+  "issue": "Evening pickup team not yet at site for the used-plate collection",
+  "response": "Vehicle was already on the way; collection completed the same night.",
+  "status": "closed",
+  "closed": "2026-11-03"
+ },
+ {
+  "raised": "2026-11-13",
+  "issue": "5CP plates not delivered on 13 Nov; water glasses short the day before",
+  "response": "280 water glasses delivered on 13 Nov. Dispatch plan corrected: 650 5CP plates delivered on 16 Nov.",
+  "status": "closed",
+  "closed": "2026-11-16"
+ },
+ {
+  "raised": "2026-11-16",
+  "issue": "No plates or glasses in the food court for breakfast, and none over the weekend",
+  "response": "Delivery reached site at 08:35 with 650 5CP plates, 250 3CP plates, 280 water glasses and 313 tea glasses. Weekend stock planning reviewed the same day.",
+  "status": "closed",
+  "closed": "2026-11-16"
+ },
+ {
+  "raised": "2026-11-17",
+  "issue": "Tea glasses not dispatched in the morning delivery",
+  "response": "Second vehicle sent; fresh tea glasses reached site at 13:23 the same day.",
+  "status": "closed",
+  "closed": "2026-11-17"
+ },
+ {
+  "raised": "2026-11-18",
+  "issue": "Some plates from the previous day's batch not cleaned or buffed properly",
+  "response": "QC supervisor re-briefed the same morning; every batch is now double-checked before dispatch.",
+  "status": "closed",
+  "closed": "2026-11-18"
+ },
+ {
+  "raised": "2026-11-20",
+  "issue": "Plates not available for breakfast",
+  "response": "Fixed the same morning. The InfinityBox account manager visited on 21 Nov and reconciled stock at site with a physical count.",
+  "status": "closed",
+  "closed": "2026-11-21"
+ },
+ {
+  "raised": "2026-12-02",
+  "issue": "Morning delivery not yet received at 09:34",
+  "response": "Vehicle reached site the same minute and stock was handed over.",
+  "status": "closed",
+  "closed": "2026-12-02"
+ },
+ {
+  "raised": "2026-12-11",
+  "issue": "Morning delivery late; no plates at site at 09:30",
+  "response": "Vehicle reached site at 09:45 and stock was handed over. The InfinityBox team acknowledged the delay and committed to on-time morning deliveries.",
+  "status": "closed",
+  "closed": "2026-12-11"
+ }
 ]

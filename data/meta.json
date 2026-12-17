@@ -1,1 +1,38 @@
-{"updated": "2026-12-10T05:30:00Z", "site": "Infosys, Gurgaon", "items": [["p5", "5CP steel plates"], ["p3", "3CP steel plates"], ["wg", "Water glasses"], ["tb", "Tea glasses"], ["ts", "Tea glasses (small)"], ["spoon", "Spoons"], ["fork", "Forks"], ["crate", "Crates with lid"]]}
+{
+ "updated": "2026-12-17T01:30:00Z",
+ "site": "Infosys, Gurgaon",
+ "items": [
+  [
+   "p5",
+   "5CP steel plates"
+  ],
+  [
+   "p3",
+   "3CP steel plates"
+  ],
+  [
+   "wg",
+   "Water glasses"
+  ],
+  [
+   "tb",
+   "Tea glasses"
+  ],
+  [
+   "ts",
+   "Tea glasses (small)"
+  ],
+  [
+   "spoon",
+   "Spoons"
+  ],
+  [
+   "fork",
+   "Forks"
+  ],
+  [
+   "crate",
+   "Crates with lid"
+  ]
+ ]
+}

@@ -307,5 +307,76 @@
   "kind": "dc",
   "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
   "src": "photos/AC4D86547CC1930346505413F47ADCF3.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "time": "20:20",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing",
+  "src": "photos/AC6C48DA5622DADB9003295C6F44C5FB.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "09:10",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
+  "src": "photos/ACA79FE6E0448EF47B1134271D94B70B.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "time": "20:07",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing",
+  "src": "photos/AC78E4BF61F7B88335AFEC9487A9B9FA.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "05:43",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing (posted the next morning)",
+  "src": "photos/AC4529E0957B390936EC2F09523EA2D8.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "time": "07:34",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
+  "src": "photos/AC152F0D554D11BAF3B6E320E21BD1AA.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "02:52",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing (posted after midnight)",
+  "src": "photos/AC127556791ED7FC7DBF23AD75F78583.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "time": "07:33",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
+  "src": "photos/AC456C7F59759729E1F475644A3D4C49.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "",
+  "kind": "stock",
+  "caption": "Daily stock report: dispatched, returned and closing stock at Infosys",
+  "src": "photos/3EB0B1BD4CF620F3A3FEC1.jpg",
+  "wide": true
+ },
+ {
+  "date": "2026-12-16",
+  "time": "02:08",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing (posted after midnight)",
+  "src": "photos/A5F35E80ADD2B76ECFAF8AFEDABB306D.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "time": "08:13",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
+  "src": "photos/AC979544758DE9103D7A484DB996EACA.jpg"
  }
 ]

@@ -8,4 +8,4 @@ Static client dashboard by InfinityBox (no build step), same build as bt-gurgaon
 - `data/escalations.json` issues raised by the Infosys site team, with response and status
 - `data/meta.json` last updated time and item labels
 
-Sources: Satish Chauhan's nightly "Closing stock at Infosys" report and the "Infosys <> Infinitybox GGN" WhatsApp group (dispatch and return challans). Data: 2 Nov – 9 Dec 2026 (5–9 Dec from challans).
+Sources: Satish Chauhan's nightly "Closing stock at Infosys" report and the "Infosys <> Infinitybox GGN" WhatsApp group (dispatch and return challans). Data: 2 Nov – 16 Dec 2026. Days without a stock report (7–11 and 14–15 Dec) are filled in from the challans.
