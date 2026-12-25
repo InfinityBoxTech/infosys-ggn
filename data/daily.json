@@ -1804,5 +1804,43 @@
    "fork": 1006,
    "crate": 3
   }
+ },
+ {
+  "date": "2026-12-24",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "delivered": {
+   "p5": 307,
+   "p3": 339,
+   "wg": 318,
+   "tb": 255,
+   "ts": 0,
+   "spoon": 528,
+   "fork": 27,
+   "crate": 8
+  },
+  "collected": {
+   "p5": 235,
+   "p3": 306,
+   "wg": 315,
+   "tb": 186,
+   "ts": 0,
+   "spoon": 340,
+   "fork": 64,
+   "crate": 7
+  },
+  "stock": {
+   "p5": 306,
+   "p3": 33,
+   "wg": 195,
+   "tb": 141,
+   "ts": 0,
+   "spoon": 516,
+   "fork": 969,
+   "crate": 4
+  }
  }
 ]
