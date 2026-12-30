@@ -1959,5 +1959,83 @@
    "fork": 1024,
    "crate": 7
   }
+ },
+ {
+  "date": "2026-12-28",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "provisional": false,
+  "delivered": {
+   "p5": 60,
+   "p3": 132,
+   "wg": 191,
+   "tb": 96,
+   "ts": 0,
+   "spoon": 161,
+   "fork": 9,
+   "crate": 4
+  },
+  "collected": {
+   "p5": 175,
+   "p3": 303,
+   "wg": 344,
+   "tb": 217,
+   "ts": 0,
+   "spoon": 380,
+   "fork": 38,
+   "crate": 7
+  },
+  "stock": {
+   "p5": 366,
+   "p3": 36,
+   "wg": 157,
+   "tb": 108,
+   "ts": 0,
+   "spoon": 476,
+   "fork": 995,
+   "crate": 4
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "dc_photos": 1,
+  "rc_photos": 1,
+  "qc_videos": 0,
+  "stock_report": true,
+  "reported": true,
+  "provisional": false,
+  "delivered": {
+   "p5": 175,
+   "p3": 303,
+   "wg": 344,
+   "tb": 217,
+   "ts": 0,
+   "spoon": 380,
+   "fork": 38,
+   "crate": 7
+  },
+  "collected": {
+   "p5": 170,
+   "p3": 280,
+   "wg": 291,
+   "tb": 234,
+   "ts": 0,
+   "spoon": 365,
+   "fork": 21,
+   "crate": 7
+  },
+  "stock": {
+   "p5": 371,
+   "p3": 59,
+   "wg": 210,
+   "tb": 91,
+   "ts": 0,
+   "spoon": 491,
+   "fork": 1012,
+   "crate": 4
+  }
  }
 ]

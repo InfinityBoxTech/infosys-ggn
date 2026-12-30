@@ -564,5 +564,49 @@
   "caption": "Daily stock report: dispatched, returned and closing stock at Infosys",
   "src": "photos/3EB02E6405211BAB3E490F.jpg",
   "wide": true
+ },
+ {
+  "date": "2026-12-28",
+  "time": "08:16",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
+  "src": "photos/AC58169356BEFED19C721041CED953F9.jpg"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "20:14",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing",
+  "src": "photos/AC5D3BC53E82B52CFB39D964E3E04ABE.jpg"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "01:42",
+  "kind": "stock",
+  "caption": "Daily stock report: dispatched, returned and closing stock at Infosys",
+  "src": "photos/3EB0163AEE340EAEE4058B.jpg",
+  "wide": true
+ },
+ {
+  "date": "2026-12-29",
+  "time": "07:23",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
+  "src": "photos/ACEA5BD4B3C5BE0D9AD4BC70113D5F54.jpg"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "20:12",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing",
+  "src": "photos/ACA298565A98AD527F21DC92B8976916.jpg"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "23:22",
+  "kind": "stock",
+  "caption": "Daily stock report: dispatched, returned and closing stock at Infosys",
+  "src": "photos/3EB0F961BFD84749CB3FFB.jpg",
+  "wide": true
  }
 ]
