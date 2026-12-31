@@ -608,5 +608,27 @@
   "caption": "Daily stock report: dispatched, returned and closing stock at Infosys",
   "src": "photos/3EB0F961BFD84749CB3FFB.jpg",
   "wide": true
+ },
+ {
+  "date": "2026-12-30",
+  "time": "07:05",
+  "kind": "dc",
+  "caption": "InfinityBox delivery challan \u00b7 clean stock delivered",
+  "src": "photos/ACDF08F1D9B47AB09F52DF2510759007.jpg"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "20:18",
+  "kind": "rc",
+  "caption": "Return challan \u00b7 used stock collected for washing",
+  "src": "photos/ACB186C379D2B38FD22FA508DA20CC43.jpg"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "22:04",
+  "kind": "stock",
+  "caption": "Daily stock report: dispatched, returned and closing stock at Infosys",
+  "src": "photos/3EB0C7B3B48B585E38821D.jpg",
+  "wide": true
  }
 ]
